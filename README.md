@@ -95,11 +95,11 @@ Claude Code, Codex and OpenCode, organized in one window. Chestnut runs your age
 - **Rate limits handled.** When a session stops on a temporary rate limit or server error, Chestnut waits and types `continue` for you, with a countdown in the tab's header. When you hit your usage cap, the session is parked and its header shows when the cap resets.
 - **Teams and helpers.** A Claude Code lead's teammates and any agent's helpers show as one badge on its card.
 - **Agent-set titles and colours.** A session can name its own card, caption its progress and pick its colour.
-- **Four views per session.** Terminal, Terminal + Inspector, Changes or Files, one key apart (⌃1 to ⌃4), and Command+P on macOS or Ctrl+P on Windows and Linux to go to any file.
+- **Four views per session.** Terminal, Terminal + Inspector, Changes or Files, one key apart (⌃1 to ⌃4), and Command+P to go to any file.
 
 ### Voice
 
-Press Command+K on macOS or Ctrl+Period on Windows and Linux and talk. Dictate into the session or any text field, or say a command and see what Chestnut will do before it runs.
+Press Command+K and talk. Dictate into the session or any text field, or say a command and see what Chestnut will do before it runs.
 
 - **Dictation runs on your Mac.** Microphone audio stays on your Mac, the speech model runs there, and dictation needs no API key.
 - **Commands you can check first.** Say "Start a new lumen kickoff workflow for LUMEN-3450", "Open the review queue" or "Search last week's rate limits". Chestnut shows what it heard and what it will do, and nothing runs until you pick it.
@@ -132,10 +132,10 @@ Review what a session changed, on your Mac or a remote machine: read the diff, c
 
 ### Search and history
 
-Every session and conversation, one search away. Type in the search field at the top of the window and results arrive grouped: sessions, messages, pull requests and tickets, artifacts, Notebook days, projects and prompts. Press Command+Enter on macOS or Ctrl+Enter on Windows and Linux for the Search view, with every matching message and filters for project and date.
+Every session and conversation, one search away. Type in the search field at the top of the window and results arrive grouped: sessions, messages, pull requests and tickets, artifacts, Notebook days, projects and prompts. Press Command+Enter for the Search view, with every matching message and filters for project and date.
 
 - **One search across every agent.** Claude Code, Codex and OpenCode conversations, including the history you already have. Conversations you have in another terminal are imported too.
-- **Find in place.** Command+F on macOS or Ctrl+F on Windows and Linux finds inside the open conversation; with a terminal focused it searches everywhere.
+- **Find in place.** Command+F finds inside the open conversation; with a terminal focused it searches everywhere.
 - **Each turn at a glance.** History folds an agent's work between your messages into one line: how long it worked and which tools it ran.
 - **Pick up where you left off.** Open an old conversation and reopen it in a tab, on the agent it ran on, in the same folder.
 - **Projects.** Group work by folder, and filter your history by project.
@@ -210,8 +210,8 @@ Your agents can be given the same commands, so a session can open new sessions a
 
 - **Quick Launch.** Saved prompts, each with its project, agent and model, one click from running.
 - **New session sheet.** Recent workspaces and projects in one sheet, driven from the keyboard, with each place to run marked.
-- **Keyboard first.** Command+T on macOS or Ctrl+T on Windows and Linux opens a session; Command+W and Command+1 to 9 close and switch between sessions.
-- **Reopen closed tabs.** Cmd+Shift+T brings back the tab you just closed.
+- **Keyboard first.** Command+T opens a session; Command+W and Command+1 to 9 close and switch between sessions.
+- **Reopen closed tabs.** Command+Shift+T brings back the tab you just closed.
 
 ### Make it yours
 

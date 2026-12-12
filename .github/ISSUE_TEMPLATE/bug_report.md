@@ -26,4 +26,4 @@ otherwise have to ask for.
 
 ## Your build
 
-<!-- Chestnut <version> · <os> · <arch>. See the About window if unsure. -->
+<!-- Chestnut <version> · <os> · <arch>. Unsure? The window footer shows "Chestnut" and the version at the bottom right, and Settings, About & updates shows it too. -->
