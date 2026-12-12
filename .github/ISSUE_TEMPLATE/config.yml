@@ -6,3 +6,6 @@ contact_links:
   - name: Questions and help
     url: https://github.com/youtilityapps/chestnut/discussions/new?category=q-a
     about: Ask a question rather than filing a bug.
+  - name: User guide
+    url: https://getchestnut.ai/docs
+    about: How to set up and use Chestnut, also built into the app under Help.
